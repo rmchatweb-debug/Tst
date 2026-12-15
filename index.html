@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RM CHAT | معرفی رسمی</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:Tahoma,sans-serif;
+  background:#03040b;
+  color:white;
+  overflow-x:hidden;
+}
+canvas{
+  position:fixed;inset:0;
+  width:100%;height:100%;
+  z-index:-1;
+}
+header{
+  padding:22px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#080b18aa;
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid #ffffff15;
+}
+.logo{
+  font-size:25px;font-weight:bold;
+  color:#56eaff;
+  text-shadow:0 0 15px #00d9ff;
+}
+header span{color:#aaa;font-size:12px}
+.hero{
+  min-height:82vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:40px 20px;
+}
+.tag{
+  border:1px solid #00eaff66;
+  color:#53edff;
+  padding:9px 18px;
+  border-radius:30px;
+  background:#00cfff12;
+  margin-bottom:25px;
+}
+h1{
+  font-size:clamp(48px,10vw,90px);
+  background:linear-gradient(90deg,#00eaff,#a45bff,#ff45bd);
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+  filter:drop-shadow(0 0 20px #00cfff55);
+}
+.hero p{
+  max-width:650px;
+  line-height:2.2;
+  color:#c3c6d9;
+  margin:22px 0 30px;
+}
+.buttons{
+  display:flex;gap:14px;flex-wrap:wrap;
+  justify-content:center;
+}
+.btn{
+  padding:15px 27px;
+  border-radius:14px;
+  text-decoration:none;
+  color:white;
+  font-weight:bold;
+  transition:.3s;
+  border:1px solid #ffffff30;
+  background:#ffffff12;
+}
+.btn.primary{
+  background:linear-gradient(100deg,#00bfff,#7455ff);
+  border:0;
+  box-shadow:0 0 25px #008cff55;
+}
+.btn:hover{transform:translateY(-5px);box-shadow:0 0 25px #00d9ff66}
+section{
+  padding:65px 7%;
+  text-align:center;
+}
+.title{
+  font-size:30px;
+  margin-bottom:35px;
+  color:#72edff;
+}
+.about{
+  max-width:800px;margin:auto;
+  padding:30px;
+  border:1px solid #ffffff20;
+  background:#10182bcc;
+  backdrop-filter:blur(15px);
+  border-radius:25px;
+  line-height:2.4;
+  color:#d5d9ec;
+}
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.feature{
+  padding:28px 20px;
+  border:1px solid #ffffff20;
+  background:#10182bcc;
+  border-radius:20px;
+  transition:.3s;
+}
+.feature:hover{
+  transform:translateY(-7px);
+  border-color:#00dfff;
+  box-shadow:0 0 25px #00cfff22;
+}
+.feature .icon{font-size:38px;margin-bottom:15px}
+.feature h3{margin-bottom:13px;color:#75eaff}
+.feature p{color:#aaa;line-height:2}
+.channels{
+  display:flex;justify-content:center;
+  flex-wrap:wrap;gap:15px;
+}
+footer{
+  text-align:center;padding:30px;
+  border-top:1px solid #ffffff18;
+  color:#888;line-height:2;
+}
+@media(max-width:500px){
+ header{padding:18px}
+ .logo{font-size:21px}
+}
+</style>
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<header>
+  <div class="logo">RM CHAT</div>
+  <span>معرفی رسمی برنامه</span>
+</header>
+
+<main>
+<div class="hero">
+  <div class="tag">✦ نسل جدید ارتباط و گفتگو ✦</div>
+  <h1>RM CHAT</h1>
+  <p>
+    به دنیای RM CHAT خوش آمدید!
+    یک تجربه متفاوت برای گفتگو، ارتباط و کشف امکانات جدید.
+    همراه ما باشید و با دنیای RM CHAT آشنا شوید.
+  </p>
+  <div class="buttons">
+    <a href="#about" class="btn primary">معرفی برنامه</a>
+    <a href="#channels" class="btn">کانال‌های رسمی</a>
+  </div>
+</div>
+
+<section id="about">
+  <h2 class="title">درباره RM CHAT</h2>
+  <div class="about">
+    RM CHAT یک برنامه چت با هدف ایجاد تجربه‌ای ساده،
+    جذاب و متفاوت در دنیای ارتباطات است.
+    ما در تلاش هستیم امکانات جدیدی به برنامه اضافه کنیم
+    و تجربه بهتری برای کاربران بسازیم.
+    <br>
+    <strong style="color:#5ceaff">RM CHAT | ارتباطی متفاوت</strong>
+  </div>
+</section>
+
+<section>
+  <h2 class="title">ویژگی‌های RM CHAT</h2>
+  <div class="features">
+    <div class="feature">
+      <div class="icon">💬</div>
+      <h3>گفتگوی آسان</h3>
+      <p>محیطی برای گفتگو و ارتباط ساده و راحت.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🎨</div>
+      <h3>ظاهر جذاب</h3>
+      <p>طراحی مدرن با تجربه کاربری زیبا.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">⚡</div>
+      <h3>تجربه سریع</h3>
+      <p>تلاش برای ارائه تجربه‌ای روان و ساده.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🚀</div>
+      <h3>به‌روزرسانی</h3>
+      <p>امکانات تازه در مسیر توسعه برنامه.</p>
+    </div>
+  </div>
+</section>
+
+<section id="channels">
+  <h2 class="title">همراه RM CHAT باشید</h2>
+  <div class="channels">
+    <a class="btn primary" href="https://rubika.ir/RMCHATKANAL">کانال روبیکا</a>
+    <a class="btn" href="https://ble.ir/RMCHATKANAL">کانال بله</a>
+  </div>
+</section>
+
+<section>
+  <h2 class="title">دانلود RM CHAT</h2>
+  <p style="color:#aaa;line-height:2;margin-bottom:22px">
+    نسخه برنامه به‌زودی در دسترس قرار می‌گیرد.
+  </p>
+  <a class="btn primary" href="#channels">اطلاع از انتشار برنامه</a>
+</section>
+</main>
+
+<footer>
+  RM CHAT © 2026
+  <br>
+  ساخته‌شده با علاقه برای کاربران
+</footer>
+
+<script>
+const canvas=document.getElementById("matrix");
+const ctx=canvas.getContext("2d");
+let w,h,columns,drops;
+const chars="0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZابتثجحخدذرزسشصضطظعغفقکلمنوهیアイウエオカキクケコ";
+const colors=["#00eaff","#00ff88","#a855f7","#ff42c8","#4388ff"];
+
+function resize(){
+  const dpr=Math.min(devicePixelRatio||1,2);
+  w=innerWidth;h=innerHeight;
+  canvas.width=w*dpr;canvas.height=h*dpr;
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  columns=Math.floor(w/17);
+  drops=Array.from({length:columns},()=>Math.random()*-100);
+}
+resize();
+window.addEventListener("resize",resize);
+
+function draw(){
+  ctx.fillStyle="rgba(3,4,11,0.12)";
+  ctx.fillRect(0,0,w,h);
+  ctx.font="14px monospace";
+
+  for(let i=0;i<drops.length;i++){
+    const char=chars[Math.floor(Math.random()*chars.length)];
+    const color=colors[Math.floor(Math.random()*colors.length)];
+    ctx.fillStyle=color;
+    ctx.shadowBlur=10;
+    ctx.shadowColor=color;
+    ctx.fillText(char,i*17,drops[i]*17);
+    ctx.shadowBlur=0;
+
+    if(drops[i]*17>h && Math.random()>.975)
+      drops[i]=0;
+    drops[i]+=.65+Math.random()*.55;
+  }
+  requestAnimationFrame(draw);
+}
+draw();
+</script>
+</body>
+</html>
